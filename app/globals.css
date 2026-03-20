@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+body { @apply bg-background text-foreground antialiased; }
+
+.glass { @apply bg-card/80 backdrop-blur border border-border/70; }
+.gradient-text { @apply bg-gradient-to-r from-white via-slate-200 to-accent bg-clip-text text-transparent; }
